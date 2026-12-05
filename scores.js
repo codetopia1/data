@@ -602,5 +602,9 @@ const scores = [
   {
     "username": "امیررضا صابری ",
     "stars": "0"
+  },
+  {
+    "username": "ریحانه و رقیه",
+    "stars": 30
   }
 ];
