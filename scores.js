@@ -609,6 +609,6 @@ const scores = [
   },
   {
     "username": "امیر امیری",
-    "stars": 18
+    "stars": 80
   }
 ];
