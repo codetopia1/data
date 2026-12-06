@@ -606,5 +606,9 @@ const scores = [
   {
     "username": "ریحانه و رقیه",
     "stars": 30
+  },
+  {
+    "username": "امیر امیری",
+    "stars": 18
   }
 ];
