@@ -610,5 +610,9 @@ const scores = [
   {
     "username": "امیر امیری",
     "stars": 80
+  },
+  {
+    "username": "Mahan 404",
+    "stars": "0"
   }
 ];
