@@ -793,5 +793,10 @@ const users = [
     "username": "امیر امیری",
     "password": 27111395,
     "time": "2026-12-06T14:34:53.698Z"
+  },
+  {
+    "username": "Mahan 404",
+    "password": 2222,
+    "time": "2026-12-15T15:32:36.256Z"
   }
 ];
