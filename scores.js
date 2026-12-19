@@ -618,5 +618,9 @@ const scores = [
   {
     "username": "زهرا البوعلی",
     "stars": "0"
+  },
+  {
+    "username": "مرصاد مهدوی",
+    "stars": "0"
   }
 ];
