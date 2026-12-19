@@ -621,6 +621,6 @@ const scores = [
   },
   {
     "username": "مرصاد مهدوی",
-    "stars": "0"
+    "stars": 111
   }
 ];
