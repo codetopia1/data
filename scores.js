@@ -622,5 +622,9 @@ const scores = [
   {
     "username": "مرصاد مهدوی",
     "stars": 111
+  },
+  {
+    "username": "محمد مهدی",
+    "stars": "0"
   }
 ];
